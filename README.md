@@ -37,15 +37,13 @@ Voy registrando todo lo que aprendo en el repo [`curso-fivem`](https://github.co
 | Proyecto | Descripción | Estado |
 | --- | --- | --- |
 | **pap_barber** | Trabajo de barbería para FiveM con puente ESX/Qbox y asientos sincronizados | En desarrollo |
-| **papito_reparto** | Trabajo de repartidor hecho desde cero, con toda la validación en el servidor | En desarrollo |
+| **papito_reparto** | Trabajo de repartidor hecho desde cero| En desarrollo |
 
 #### 🎓 Formación y certificaciones
 
-- Analista Programador (en curso), Duoc UC
-- Ayudante de Fundamentos de Programación, Duoc UC
+- Ingeniería en Informatica (en curso), Duoc UC
 - Oracle Cloud Infrastructure Foundations Associate (1Z0-1085)
 
 #### 📫 Contacto
 
-- Correo: tu-correo@ejemplo.com
-- Discord de PapitoDev: *(próximamente)*
+- Discord de PapitoDev: https://discord.com/users/600833243691876384
