@@ -1,6 +1,6 @@
 ### Hola, soy Victor Rodríguez 👋
 
-Estudiante de **Analista Programador en Duoc UC** y desarrollador de recursos para **FiveM** bajo la marca **PapitoDev**. Me gusta entender cómo funcionan las cosas por dentro: escribir código seguro, que rinda bien y que otro dev pueda leer.
+Estudiante de **Ingeniería en Informatica en Duoc UC** y desarrollador de recursos para **FiveM** bajo la marca **Papito**. Me gusta entender cómo funcionan las cosas por dentro: escribir código seguro, que rinda bien y que otro dev pueda leer.
 
 📍 San Bernardo, Chile
 
